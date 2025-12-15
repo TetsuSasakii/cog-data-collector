@@ -3,7 +3,7 @@
 This repository provides **prototype Jupyter notebooks** for large-scale geospatial
 data acquisition and conversion into **Cloud Optimized GeoTIFFs (COGs)**.
 
-<img src="img/collect_flow.png" width="30%" title="Work flow of sentinel-1,2 collection.">
+<img src="img/collect_flow.png" width="30%" alt="Work flow of sentinel-1,2 collection.">
   
 ⚠️ **Status: Prototype / Work in Progress**  
 A unified CLI-based pipeline is currently under development.
@@ -23,7 +23,7 @@ These notebooks demonstrate an end-to-end workflow for:
 The workflow is designed for **large-area processing** (e.g., Hokkaido, Japan),
 where single-shot exports are impractical due to size or quota limitations.
 
-<img src="img/b3.png" width="30%" title="Sample COG generated through collect_s2.ipynb (B3).">
+<img src="img/b3.png" width="30%" alt="Sample COG generated through collect_s2.ipynb (B3).">
   
 
 ---
