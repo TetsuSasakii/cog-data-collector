@@ -28,8 +28,9 @@ where single-shot exports are impractical due to size or quota limitations.
 | Notebook | Description |
 |--------|-------------|
 | `collect_s1.ipynb` | Prototype workflow for Sentinel-1 GRD data acquisition (ASC/DESC, VV/VH) and COG generation |
+| `collect_s2.ipynb` | Prototype workflow for Sentinel-2 MSI data acquisition (B1-12, EVI, NDVI) and COG generation |
 
-Additional notebooks for DEM, Sentinel-2, and embedding-based products will be added.
+Additional notebooks for DEM, and embedding-based products will be added.
 
 ---
 
